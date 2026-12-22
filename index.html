@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Даниил Сосницкий | Автоматизация бизнес-процессов</title>
+  <meta name="description" content="Портфолио Даниила Сосницкого, разработчика-интегратора. Разрабатываю внутренние сервисы и ИИ-ассистентов, автоматизирую бизнес-процессы и создаю контент с помощью ИИ.">
+  <meta name="theme-color" content="#f9f9f6">
+  <link rel="icon" type="image/svg+xml" href="icons/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="start">
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="case-lines" viewBox="0 0 600 240" preserveAspectRatio="none">
+      <g fill="none" stroke="currentColor">
+        <path d="M-5 70C180 335 320 -150 605 0"/>
+        <path d="M-5 79C180 338 320 -141 605 13"/>
+        <path d="M-5 88C180 341 320 -132 605 26"/>
+        <path d="M-5 97C180 344 320 -123 605 39"/>
+        <path d="M-5 106C180 347 320 -114 605 52"/>
+        <path d="M-5 115C180 350 320 -105 605 65"/>
+        <path d="M-5 124C180 353 320 -96 605 78"/>
+        <path d="M-5 133C180 356 320 -87 605 91"/>
+        <path d="M-5 142C180 359 320 -78 605 104"/>
+        <path d="M-5 151C180 362 320 -69 605 117"/>
+        <path d="M-5 160C180 365 320 -60 605 130"/>
+        <path d="M-5 169C180 368 320 -51 605 143"/>
+        <path d="M-5 178C180 371 320 -42 605 156"/>
+        <path d="M-5 187C180 374 320 -33 605 169"/>
+        <path d="M-5 196C180 377 320 -24 605 182"/>
+      </g>
+    </symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="filmstrip" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4m10 0h4M3 15h4m10 0h4M7 12h10"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 5q0-2 2-1l12 7q1.6 1 0 2L9 20q-2 1-2-1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="M2.1 10.6 20.8 3q2.1-.85 1.65 1.84L19.6 19.7q-.36 2.4-2.46 1.06l-6.28-4.52q-1.11-.85.06-2l6.16-6.07q.73-.75-.2-.28l-8.74 5.57q-.97.61-2.26.25L2 12.45q-2.46-.8.1-1.85Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="max" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12.1 1C5.7 1 1 5.6 1 12c0 3.3 1.5 6 1.6 9.6.1 1.9 3.3 1.3 4.9-.5 1.5 1.2 3.5 1.9 5.4 1.9C18.6 23 23 18.1 23 12 23 5.7 18.4 1 12.1 1Zm.2 5.4a5.7 5.7 0 0 1 5.3 5.8 5.6 5.6 0 0 1-5.8 5.5c-1.3 0-2.5-.5-3.4-1.3-.6.7-1.3 1.2-1.8 1.1-.8-.2-1-3.2-.9-5.3.2-3.5 2.8-6 6.6-5.8Z"/>
+    </symbol>
+    <symbol id="vk" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M13.1 19.2C4.9 19.2.2 13.8 0 4.8h4.1c.1 6.6 3.2 9.4 5.6 10V4.8h3.8v5.7c2.4-.2 4.9-2.8 5.7-5.7h3.9a11.2 11.2 0 0 1-5.3 7.2 11.4 11.4 0 0 1 6.2 7.2h-4.3a7.2 7.2 0 0 0-6.2-5.2v5.2Z"/>
+    </symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 2.5 2.5L16 13"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="m4 15 11-11a3 3 0 0 1 4.25 4.25L8 19.5 3 21l1-6Zm9-9 4.5 4.5M13 21h8"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+    <symbol id="loop" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.2 7M3 4v7h7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="sheet" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14.5h18M10 9v11"/></symbol>
+    <symbol id="inbox" viewBox="0 0 24 24"><path d="M3 13 6 4h12l3 9v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM3 13h5l1.5 3h5l1.5-3h5"/></symbol>
+    <symbol id="stock" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M4 3v17h17M8 15v-4m5 4V5m5 10V8"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h5"/></symbol>
+    <symbol id="wave" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+  <a class="skip" href="#headline">К содержанию</a>
+  <div class="mast">
+    <header class="wrap header">
+      <a class="identity" href="#start" aria-label="Даниил Сосницкий, в начало"><img src="icons/mark.svg" width="52" height="30" alt=""><span>Даниил Сосницкий</span></a>
+      <nav id="menu" aria-label="Разделы сайта">
+        <a href="#about">Обо мне</a><a href="#projects">Проекты</a><a href="#process">Как работаю</a><a href="#solutions">Примеры</a><a href="#contact">Контакты</a>
+      </nav>
+      <div class="social-links" role="group" aria-label="Личные контакты">
+        <a class="social-link" title="Telegram" aria-label="Написать в Telegram" href="https://t.me/danieli234" target="_blank" rel="noopener noreferrer">
+          <svg class="ic" aria-hidden="true"><use href="#plane"/></svg>
+        </a>
+        <a class="social-link" title="MAX" aria-label="Написать в MAX" href="https://max.ru/u/f9LHodD0cOLFV9ATQnJTPu05Mphyzi92l-kBIsTHcuWVxW2CRuLF75scmoc" target="_blank" rel="noopener noreferrer">
+          <svg class="ic" aria-hidden="true"><use href="#max"/></svg>
+        </a>
+        <a class="social-link" title="ВКонтакте" aria-label="Написать во ВКонтакте" href="https://vk.ru/write239978130" target="_blank" rel="noopener noreferrer">
+          <svg class="ic" aria-hidden="true"><use href="#vk"/></svg>
+        </a>
+      </div>
+      <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><i></i><i></i></button>
+    </header>
+    <div class="read-progress" aria-hidden="true"></div>
+  </div>
+  <main id="main">
+    <div class="top">
+      <section class="hero-shell" aria-labelledby="headline">
+        <svg class="tide" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="tide-ink" x1="0" x2="1" y1="0" y2="0">
+              <stop stop-color="#178967" stop-opacity="0"/>
+              <stop offset=".25" stop-color="#179575" stop-opacity=".38"/>
+              <stop offset=".6" stop-color="#398d72" stop-opacity=".68"/>
+              <stop offset="1" stop-color="#148b69" stop-opacity=".38"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#tide-ink)" stroke-width="1"></g>
+        </svg>
+        <div class="hero wrap">
+          <div class="hero-intro">
+            <p class="hero-name">Даниил Сосницкий</p>
+            <p class="hero-role">Разработчик-интегратор</p>
+          </div>
+          <div class="hero-copy">
+            <h1 id="headline" tabindex="-1"><span>Автоматизация</span> <span>бизнес-процессов</span></h1>
+            <p>Разрабатываю внутренние сервисы и&nbsp;ИИ‑ассистентов, чтобы ваша команда тратила меньше времени на&nbsp;рутину. С&nbsp;помощью ИИ создаю контент и&nbsp;автоматизирую выпуск постов и&nbsp;видео.</p>
+            <div class="actions">
+              <a class="btn primary" href="https://t.me/danieli234" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#plane"/></svg>Обсудить задачу в Telegram</a>
+              <span class="action-hint">Веду проект лично от&nbsp;идеи до&nbsp;запуска</span>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="hero-portrait">
+              <img src="media/daniil.webp" width="882" height="980" alt="Даниил Сосницкий" fetchpriority="high">
+            </div>
+            <a class="flow" hidden href="#projects" aria-label="Перейти к проекту Reelcraft. Как из записи голоса получается ролик">
+              <span><svg class="ic" aria-hidden="true"><use href="#wave"/></svg>Голос</span><i></i>
+              <span><svg class="ic" aria-hidden="true"><use href="#filmstrip"/></svg>Монтаж</span><i></i>
+              <span><svg class="ic" aria-hidden="true"><use href="#play"/></svg>Ролик</span>
+            </a>
+          </div>
+        </div>
+      </section>
+     <div class="wrap">
+      <div class="stack" role="group" aria-label="Рабочие инструменты">
+        <span class="mono stacklabel">Мой стек</span>
+        <div class="brands">
+          <span class="n8n"><img src="icons/n8n.svg" alt="">n8n</span>
+          <span><img src="icons/make.svg" alt="">Make</span>
+          <span><img src="icons/python.svg" alt="">Python</span>
+          <span class="pg"><img src="icons/postgresql.svg" alt="">PostgreSQL</span>
+          <span><img src="icons/openai.svg" alt="">OpenAI</span>
+          <span><img src="icons/anthropic.svg" alt="">Anthropic</span>
+          <span title="Google Antigravity"><img src="icons/antigravity.svg" alt="">Antigravity</span>
+          <span><img src="icons/telegram.svg" alt="">Telegram</span>
+        </div>
+      </div>
+     </div>
+    </div>
+
+    <section class="about section" id="about" aria-labelledby="about-h">
+      <div class="wrap story">
+        <div class="author">
+          <h2 id="about-h">Обо мне</h2>
+          <p class="lead-name">Я Даниил Сосницкий. Разрабатываю и&nbsp;внедряю сервисы для&nbsp;бизнеса.</p>
+          <p>Однажды вечером я&nbsp;посмотрел на&nbsp;YouTube ролик про&nbsp;n8n. Собрал первую автоматизацию, и&nbsp;меня затянуло. Потом освоил базы данных и&nbsp;научился писать ИИ‑агентов без&nbsp;конструкторов.</p>
+          <p>Больше всего горжусь системой, которую написал для&nbsp;себя. Она планирует мой день, ищет темы для&nbsp;блога и&nbsp;монтирует ролики из&nbsp;моих голосовых записей.</p>
+        </div>
+        <div class="principles">
+          <h3 id="why-h">Почему стоит выбрать меня?</h3>
+          <ol class="reasons" aria-labelledby="why-h">
+            <li class="reason">
+              <h4>
+                <button type="button" aria-controls="reason-1" aria-expanded="true" disabled>
+                  <span class="mono" aria-hidden="true">01</span>
+                  <span>К&nbsp;вашему проекту отношусь как к&nbsp;собственному</span>
+                  <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+                </button>
+              </h4>
+              <div class="reason-copy" id="reason-1">
+                <p>Перед началом работы я&nbsp;задаю себе один вопрос — как бы я&nbsp;поступил, если бы это был мой бизнес и&nbsp;мои деньги? Изучаю процессы, определяю приоритеты и&nbsp;предлагаю решения, которые могут принести наибольшую пользу при&nbsp;разумных затратах.</p>
+              </div>
+            </li>
+            <li class="reason">
+              <h4>
+                <button type="button" aria-controls="reason-2" aria-expanded="true" disabled>
+                  <span class="mono" aria-hidden="true">02</span>
+                  <span>Могу отговорить вас от&nbsp;разработки</span>
+                  <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+                </button>
+              </h4>
+              <div class="reason-copy" id="reason-2">
+                <p>Если вашу задачу можно решить быстрее и&nbsp;дешевле с&nbsp;помощью уже существующих инструментов, я&nbsp;обязательно об&nbsp;этом скажу. Даже если на&nbsp;этом моя работа закончится. Для меня доверие клиента ценнее разового заработка.</p>
+              </div>
+            </li>
+            <li class="reason">
+              <h4>
+                <button type="button" aria-controls="reason-3" aria-expanded="true" disabled>
+                  <span class="mono" aria-hidden="true">03</span>
+                  <span>Не&nbsp;ограничен возможностями конструкторов</span>
+                  <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+                </button>
+              </h4>
+              <div class="reason-copy" id="reason-3">
+                <p>Я&nbsp;прошёл путь от&nbsp;простых автоматизаций в&nbsp;n8n до&nbsp;самостоятельной разработки сервисов и&nbsp;ИИ‑агентов. Это позволяет мне сочетать готовые технологии с&nbsp;собственным кодом и&nbsp;создавать индивидуальные решения под задачи вашего бизнеса.</p>
+              </div>
+            </li>
+            <li class="reason">
+              <h4>
+                <button type="button" aria-controls="reason-4" aria-expanded="true" disabled>
+                  <span class="mono" aria-hidden="true">04</span>
+                  <span>Знаю цену ежедневной рутине</span>
+                  <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+                </button>
+              </h4>
+              <div class="reason-copy" id="reason-4">
+                <p>Когда я&nbsp;работал на&nbsp;складе Ozon, я&nbsp;на собственном опыте понял, насколько утомительным может быть даже самое простое действие, если повторять его всю смену. Сегодня я&nbsp;создаю инструменты, которые освобождают людей от&nbsp;такой работы. И&nbsp;именно это приносит мне особое удовольствие.</p>
+              </div>
+            </li>
+            <li class="reason">
+              <h4>
+                <button type="button" aria-controls="reason-5" aria-expanded="true" disabled>
+                  <span class="mono" aria-hidden="true">05</span>
+                  <span>Снижаю риски ваших вложений</span>
+                  <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+                </button>
+              </h4>
+              <div class="reason-copy" id="reason-5">
+                <p>Даже самую масштабную идею можно начать с&nbsp;небольшой рабочей версии. Вы сможете протестировать её на&nbsp;реальных задачах, оценить пользу для бизнеса и&nbsp;принять взвешенное решение о&nbsp;дальнейших инвестициях.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <div class="about-tail">
+          <a class="textlink about-link" href="#projects">К моим проектам<svg class="ic" aria-hidden="true"><use href="#down"/></svg></a>
+          <svg class="about-wave" viewBox="0 0 600 140" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="wave-ink" x1="0" x2="1" y1="0" y2="0">
+                <stop stop-color="#57c6a9" stop-opacity="0"/>
+                <stop offset=".2" stop-color="#57c6a9" stop-opacity=".5"/>
+                <stop offset=".6" stop-color="#a7e6c6"/>
+                <stop offset=".84" stop-color="#57c6a9" stop-opacity=".72"/>
+                <stop offset="1" stop-color="#57c6a9" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g stroke="url(#wave-ink)" fill="none"></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+  <div class="wrap">
+    <section class="section" id="projects" aria-labelledby="projects-h">
+      <div class="heading"><h2 id="projects-h">Мои проекты</h2>
+        <a class="textlink" href="https://github.com/daniil-sosnitsky" target="_blank" rel="noopener noreferrer">GitHub<svg class="ic"><use href="#out"/></svg></a>
+      </div>
+      <div class="works">
+        <article class="feature">
+          <button type="button" class="film-art" data-film aria-label="Смотреть ролик о радаре тем, 48 секунд">
+            <span class="soundtrack" aria-hidden="true"></span>
+            <span class="phone"><img src="media/radar.jpg" alt="Кадр из видео о радаре конкурентов" width="540" height="960" loading="lazy"></span>
+            <span class="film-play"><svg class="ic"><use href="#play"/></svg></span>
+            <span class="time mono">Смотреть ролик · 0:48</span>
+          </button>
+          <div class="feature-copy">
+            <span class="mono toolkit">Remotion · Whisper · TypeScript</span>
+            <h3>Reelcraft</h3>
+            <p>После записи голоса мне приходилось вручную подбирать кадры и&nbsp;синхронизировать субтитры с&nbsp;речью. Теперь я загружаю запись в&nbsp;Reelcraft и&nbsp;получаю готовый ролик с&nbsp;монтажом, музыкой и&nbsp;субтитрами.</p>
+            <div class="feature-actions">
+              <button data-film="lesson" class="btn compare" type="button"><svg class="ic" aria-hidden="true"><use href="#wave"/></svg>Сравнить голос и монтаж</button>
+              <button class="textlink" type="button" data-case="reelcraft" aria-haspopup="dialog">Открыть кейс<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+              <a class="textlink" href="https://github.com/daniil-sosnitsky/reelcraft" rel="noopener noreferrer" target="_blank">Исходный код<svg class="ic"><use href="#out"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <div class="pair">
+          <article class="paper paper-manager">
+            <div class="case-art" aria-hidden="true">
+              <svg class="case-tide" preserveAspectRatio="none" viewBox="0 0 600 240"><use href="#case-lines"/></svg>
+              <div class="sketch">
+                <span class="speech">Сколько стоит ремонт двушки?<small>22:48</small></span>
+                <span class="speech">Какая площадь у квартиры?<small>22:48</small></span>
+                <span class="speech">58&nbsp;м², новостройка<small>22:49</small></span>
+              </div>
+            </div>
+            <div class="case-copy">
+              <span class="toolkit mono">ИИ-менеджер · Сайт и Telegram</span>
+              <h3>Приём заявок на&nbsp;ремонт 24/7</h3>
+              <p>Клиенты писали в&nbsp;ремонтную компанию вечером и&nbsp;ждали ответа до&nbsp;утра. Я настроил ИИ‑менеджера, который сразу отвечает по&nbsp;прайсу, уточняет площадь квартиры и&nbsp;список работ, а&nbsp;затем передаёт заявку сотруднику.</p>
+              <button type="button" class="textlink" data-case="manager" aria-haspopup="dialog">Посмотреть переписку<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+          <article class="paper paper-knowledge">
+            <div class="case-art" aria-hidden="true">
+              <svg class="case-tide" preserveAspectRatio="none" viewBox="0 0 600 240"><use href="#case-lines"/></svg>
+              <div class="sketch">
+                <div class="rule-page"><b><svg class="ic" aria-hidden="true"><use href="#quote"/></svg>Регламент продаж</b>
+                  <span></span><i></i><strong>4.2 &nbsp; Согласование скидок</strong><span></span><i></i>
+                </div>
+                <span class="rule-lens"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5"><circle cx="27" cy="27" r="20"/><path d="M42 42l14 14" stroke-linecap="round"/></svg></span>
+              </div>
+            </div>
+            <div class="case-copy">
+              <span class="toolkit mono">ИИ-помощник · База знаний</span>
+              <h3>Поиск ответов в&nbsp;документах компании</h3>
+              <p>Покупатель просит скидку 12%. Менеджер не&nbsp;помнит, может&nbsp;ли он одобрить её сам. ИИ‑помощник находит ответ в&nbsp;инструкции и&nbsp;показывает, с&nbsp;кем согласовать скидку.</p>
+              <button type="button" class="textlink" data-case="knowledge" aria-haspopup="dialog">Сверить ответ с инструкцией<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+          <article class="paper paper-crm">
+            <div class="case-art" aria-hidden="true">
+              <svg class="case-tide" preserveAspectRatio="none" viewBox="0 0 600 240"><use href="#case-lines"/></svg>
+              <div class="sketch">
+                <div class="route-input"><span><svg class="ic" aria-hidden="true"><use href="#quote"/></svg>Сайт</span><span><svg class="ic" aria-hidden="true"><use href="#plane"/></svg>Telegram</span></div>
+                <svg class="route" viewBox="0 0 100 120" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M0 16h26C55 16 42 60 72 60H100M0 104h26C55 104 42 60 72 60" /><circle cx="75" cy="60" r="6" fill="currentColor"/></svg>
+                <div class="route-deal"><small>CRM</small><strong>Сделка № 184</strong><span><svg class="ic" aria-hidden="true"><use href="#check"/></svg>25 светильников</span></div>
+              </div>
+            </div>
+            <div class="case-copy">
+              <span class="toolkit mono">Интеграция CRM · Сайт и Telegram</span>
+              <h3>Обновление заказов в&nbsp;CRM через Telegram</h3>
+              <p>Клиент заказал на&nbsp;сайте 20&nbsp;светильников, а&nbsp;в&nbsp;Telegram попросил ещё пять. Если менеджер пропустит сообщение, он выставит неверный счёт. Система сама находит заказ по&nbsp;номеру и&nbsp;меняет количество на&nbsp;25.</p>
+              <button type="button" class="textlink" data-case="crm" aria-haspopup="dialog">Сравнить заявку и заказ<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+          <article class="paper paper-content">
+            <div class="case-art" aria-hidden="true">
+              <svg class="case-tide" preserveAspectRatio="none" viewBox="0 0 600 240"><use href="#case-lines"/></svg>
+              <div class="sketch">
+                <div class="post-proof"><svg class="ic" aria-hidden="true"><use href="#pen"/></svg><strong>Как исправить<br>текст на обложке</strong><span></span><i></i><span></span></div>
+                <div class="video-proof"><svg class="ic" aria-hidden="true"><use href="#filmstrip"/></svg><b>ПАМЯТЬ<span>Ь</span></b><small>ПАМЯТЬ <svg class="ic" aria-hidden="true"><use href="#check"/></svg></small></div>
+              </div>
+            </div>
+            <div class="case-copy">
+              <span class="toolkit mono">Мой блог · Telegram и видео</span>
+              <h3>Подготовка постов и&nbsp;сценариев с&nbsp;ИИ</h3>
+              <p>Раньше я отдельно писал пост для Telegram и&nbsp;сценарий ролика на&nbsp;ту&nbsp;же тему. Теперь я записываю идею один раз, а&nbsp;система готовит оба текста и&nbsp;обложку. Я проверяю их перед публикацией.</p>
+              <button type="button" class="textlink" data-case="content" aria-haspopup="dialog">Сравнить пост и сценарий<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+          <article class="paper paper-stock">
+            <div class="case-art" aria-hidden="true">
+              <svg class="case-tide" preserveAspectRatio="none" viewBox="0 0 600 240"><use href="#case-lines"/></svg>
+              <div class="sketch">
+                <div class="stock-proof"><b>Запас по размерам</b><small>До поставки 6 дней</small>
+                  <span style="--level:35%">M<i></i><b>3,5 дня</b></span>
+                  <span style="--level:100%">L<i></i><b>10 дней</b></span>
+                  <span style="--level:30%">XL<i></i><b>3 дня</b></span>
+                </div>
+              </div>
+            </div>
+            <div class="case-copy">
+              <span class="toolkit mono">Маркетплейс · Контроль остатков</span>
+              <h3>Расчёт поставки на&nbsp;маркетплейс</h3>
+              <p>На складе ещё 20&nbsp;футболок, но&nbsp;размер XL закончится за&nbsp;три дня до&nbsp;поставки. Калькулятор учитывает продажи и&nbsp;остатки по&nbsp;каждому размеру и&nbsp;показывает, сколько футболок нужно довезти.</p>
+              <button type="button" class="textlink" data-case="stock" aria-haspopup="dialog">Проверить расчёт<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section id="process" class="section wrap" aria-labelledby="process-h">
+    <div class="process">
+      <div class="process-intro">
+        <h2 id="process-h">Как работаю</h2>
+        <p>Для начала достаточно описать задачу своими словами. Можно без&nbsp;техзадания. Детали обсудим в&nbsp;переписке или на&nbsp;созвоне.</p>
+        <a class="textlink" href="#contact">Связаться со мной<svg class="ic" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><div><h3>Разбираем один пример</h3><p>Покажите, как вы в&nbsp;последний раз собирали отчёт или проверяли заявку. Если задачу можно решить настройкой вашей программы, начну с&nbsp;неё.</p></div></li>
+        <li><span>02</span><div><h3>Проверяю сложный шаг</h3><p>На обезличенном примере проверю, можно ли связать данные. Например, совпадают ли артикулы в&nbsp;двух прайсах и&nbsp;что делать с&nbsp;неоднозначными позициями.</p></div></li>
+        <li><span>03</span><div><h3>Согласуем объём и стоимость</h3><p>Опишу, что сделаю на&nbsp;первом этапе, сколько это займёт и&nbsp;как мы проверим результат. Зафиксируем договорённости до&nbsp;начала разработки.</p></div></li>
+        <li><span>04</span><div><h3>Разрабатываю и запускаю</h3><p>Проверим работу программы на&nbsp;данных, по&nbsp;которым команда уже знает верный результат. Покажу, как пользоваться инструментом, и&nbsp;оставлю инструкцию.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="solutions section" id="solutions" aria-labelledby="solutions-h">
+    <div class="wrap">
+      <h2 id="solutions-h">Что можно автоматизировать</h2>
+      <div class="showroom">
+        <div class="selectors">
+          <p>Выберите задачу и&nbsp;попробуйте изменить исходные данные. Расчёт обновится сразу. Все примеры вымышлены.</p>
+          <div class="choices" aria-label="Выбор задачи" role="group">
+            <button type="button" data-scene="prices" aria-pressed="true" aria-controls="demo"><svg class="ic" aria-hidden="true"><use href="#sheet"/></svg>Сверка прайсов<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" data-scene="leads" aria-pressed="false" aria-controls="demo"><svg class="ic" aria-hidden="true"><use href="#inbox"/></svg>Заявки в CRM<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" data-scene="stock" aria-pressed="false" aria-controls="demo"><svg class="ic" aria-hidden="true"><use href="#stock"/></svg>Остатки на складе<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" data-scene="trips" aria-pressed="false" aria-controls="demo"><svg class="ic" aria-hidden="true"><use href="#chart"/></svg>Отчёт по рейсам<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" data-scene="quote" aria-pressed="false" aria-controls="demo"><svg class="ic" aria-hidden="true"><use href="#quote"/></svg>Коммерческое предложение<svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <div class="demo" id="demo">
+          <div class="demo-top">
+            <h3 id="demo-type">Прайсы поставщика</h3>
+            <button type="button" id="reset" aria-label="Сбросить пример" title="Сбросить пример"><svg class="ic" aria-hidden="true"><use href="#loop"/></svg></button>
+          </div>
+          <div id="options" role="group" aria-label="Этапы обработки">
+            <button type="button" aria-pressed="false">На входе</button>
+            <button type="button" aria-pressed="false">Проверка</button>
+            <button type="button" aria-pressed="true">Результат</button>
+          </div>
+          <div class="parameter">
+            <span id="parameter-label"></span>
+            <div role="group" aria-labelledby="parameter-label">
+              <button type="button" data-change="-1" aria-label="Уменьшить значение">−</button>
+              <output id="parameter-value"></output>
+              <button type="button" data-change="1" aria-label="Увеличить значение">+</button>
+            </div>
+          </div>
+          <div id="preview"></div>
+          <div id="result" aria-live="polite" aria-atomic="true"></div>
+          <a class="textlink scene-link" href="https://t.me/danieli234" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#plane"/></svg><span>Обсудить такую задачу</span><svg class="ic" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <noscript>Включите JavaScript для просмотра расчётов. Можно сразу написать мне в Telegram и описать свою задачу.</noscript>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div><h2>Что вы делаете вручную<span>?</span></h2>
+         <p>Расскажите, что приходится повторять и&nbsp;какой результат вам нужен. Можно приложить пример файла или запись экрана без личных данных. Я&nbsp;подскажу, с&nbsp;чего начать.</p></div>
+        <div class="contact-actions">
+          <a href="https://t.me/danieli234" rel="noopener noreferrer" target="_blank" aria-label="Написать в Telegram">
+            <svg class="ic" aria-hidden="true"><use href="#plane"/></svg>Telegram<svg class="ic" aria-hidden="true"><use href="#out"/></svg>
+          </a>
+          <a href="https://max.ru/u/f9LHodD0cOLFV9ATQnJTPu05Mphyzi92l-kBIsTHcuWVxW2CRuLF75scmoc" rel="noopener noreferrer" target="_blank">
+            <svg class="ic" aria-hidden="true"><use href="#max"/></svg>MAX<svg class="ic" aria-hidden="true"><use href="#out"/></svg>
+          </a>
+          <a href="https://vk.ru/write239978130" rel="noopener noreferrer" target="_blank">
+            <svg class="ic" aria-hidden="true"><use href="#vk"/></svg>ВКонтакте<svg class="ic" aria-hidden="true"><use href="#out"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="signature">
+        <span><img src="icons/mark.svg" width="36" height="20" alt="">© Даниил Сосницкий</span>
+        <a class="back-top" href="#start">Наверх<svg class="ic" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="film" aria-labelledby="film-title">
+    <div class="modal-top">
+      <h3 id="film-title">Reelcraft</h3>
+      <button type="button" data-close aria-label="Закрыть видео" autofocus><svg class="ic" aria-hidden="true"><use href="#plus"/></svg></button>
+    </div>
+    <div class="movies" role="group" aria-label="Выбрать ролик">
+      <button type="button" data-movie="radar" aria-pressed="true">Радар тем</button>
+      <button type="button" data-movie="lesson" aria-pressed="false">Урок</button>
+      <button type="button" data-movie="review" aria-pressed="false">Обзор</button>
+    </div>
+    <div class="clip" data-clip="radar">
+      <video src="media/radar.mp4" controls playsinline preload="none" poster="media/radar.jpg" aria-label="Как отобрать темы для канала. Субтитры в кадре">Ролик доступен по ссылке ниже.</video>
+      <a class="filelink" href="media/radar.mp4" download="Reelcraft.mp4">Скачать видео</a>
+    </div>
+    <div class="clip" data-clip="lesson" hidden>
+      <video src="media/lesson.mp4" controls playsinline preload="none" poster="media/lesson.jpg" aria-label="Урок с персонажем, фрагмент с субтитрами"></video>
+      <div class="voice">
+        <span>Исходная озвучка</span><span class="mono">Фрагмент · 18 с</span>
+        <audio src="media/lesson.m4a" controls preload="none" aria-label="Озвучка. Урок с персонажем"></audio>
+      </div>
+    </div>
+    <div class="clip" data-clip="review" hidden>
+      <video src="media/review.mp4" controls playsinline preload="none" poster="media/review.jpg" aria-label="Обзор Agent Reach, фрагмент с субтитрами"></video>
+      <div class="voice">
+        <span>Исходная озвучка</span><span class="mono">Фрагмент · 15 с</span>
+        <audio src="media/review.m4a" controls preload="none" aria-label="Озвучка. Обзор Agent Reach"></audio>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="case-view" aria-labelledby="case-title">
+    <div class="modal-top">
+      <button type="button" data-prev-case aria-label="Предыдущий кейс"><svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span class="mono" id="case-number"></span>
+      <button type="button" data-next-case aria-label="Следующий кейс"><svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button type="button" data-close aria-label="Закрыть кейс" autofocus><svg class="ic" aria-hidden="true"><use href="#plus"/></svg></button>
+    </div>
+    <div class="case-inside">
+      <h3 id="case-title" aria-live="polite"></h3>
+      <div id="case-body"></div>
+      <a class="btn primary case-contact" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#plane"/></svg>Обсудить похожую задачу</a>
+    </div>
+  </dialog>
+  <template id="case-reelcraft" data-topic="автоматический монтаж коротких роликов">
+    <div id="case-story">
+      <h4>Что было</h4>
+      <p>После записи голоса нужно было разметить речь, подобрать кадры, расставить субтитры и&nbsp;вручную приглушить музыку там, где я говорю.</p>
+      <h4>Цель</h4>
+      <p>Сохранить мой голос и&nbsp;ритм рассказа, а&nbsp;повторяющиеся операции монтажа передать программе.</p>
+      <h4>Что я автоматизировал</h4>
+      <ol>
+        <li>Подключил Whisper, чтобы получить текст и&nbsp;время произнесения каждого слова.</li>
+        <li>Собрал в&nbsp;Remotion сцены для скриншотов, титров и&nbsp;переходов. Их длительность зависит от&nbsp;озвучки.</li>
+        <li>Настроил подсветку слов в&nbsp;такт речи, громкость музыки и&nbsp;экспорт вертикального видео. Перед публикацией проверяю монтаж.</li>
+      </ol>
+    </div>
+    <div class="case-output">
+      <h4>Результат</h4>
+      <p id="case-result" aria-live="polite">Из записи получается ролик 1080 × 1920 с&nbsp;моим голосом, музыкой и&nbsp;субтитрами. В&nbsp;портфолио есть три ролика, для двух оставил фрагменты исходной озвучки.</p>
+      <div class="case-sample">
+        <small>Материалы из Reelcraft</small>
+        <div class="case-stages" role="group" aria-label="Что показать">
+          <button type="button" data-stage aria-pressed="true">Озвучка</button>
+          <button type="button" data-stage aria-pressed="false">Монтаж</button>
+        </div>
+        <div data-panel>
+          <div class="case-track"><svg class="ic"><use href="#wave"/></svg><div><strong>Урок с персонажем</strong><small>Исходный голос · 18 секунд</small></div></div>
+          <p>Сначала послушайте, как звучит фрагмент без музыки и&nbsp;монтажа. Оригинальная дорожка есть и&nbsp;под видео.</p>
+          <audio controls preload="metadata" aria-label="Исходная запись для урока"></audio>
+        </div>
+        <div data-panel hidden>
+          <div class="case-video"><img src="media/lesson.jpg" alt="Кадр из урока" width="72" height="128"><div><strong>Урок с персонажем</strong><p>Проверьте, как субтитры и&nbsp;смена сцен совпадают с&nbsp;голосом.</p></div></div>
+          <button type="button" class="textlink" data-watch>Смотреть урок<svg class="ic" aria-hidden="true"><use href="#play"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </template>
+  <template id="case-manager" data-topic="ИИ-менеджера для приёма заявок в нерабочее время">
+    <div id="case-story">
+      <h4>Что было</h4>
+      <p>В ремонтную компанию писали по&nbsp;вечерам. Клиенты спрашивали о&nbsp;ценах и&nbsp;сроках, а&nbsp;менеджеры видели сообщения только на&nbsp;следующий день.</p>
+      <h4>Цель</h4>
+      <p>Ответить на&nbsp;вопросы клиента сразу, чтобы утром менеджер мог обсудить смету и&nbsp;договориться о&nbsp;замере.</p>
+      <h4>Что я автоматизировал</h4>
+      <ol>
+        <li>Подключил ИИ-консультанта к&nbsp;сайту и&nbsp;Telegram. За&nbsp;основу ответов взял услуги и&nbsp;прайс компании.</li>
+        <li>Настроил уточняющие вопросы. Для расчёта важны площадь, состояние квартиры и&nbsp;перечень работ.</li>
+        <li>Организовал передачу заявки с&nbsp;контактом клиента. Индивидуальную смету и&nbsp;дату выезда согласует специалист.</li>
+      </ol>
+    </div>
+    <div class="case-output">
+      <h4>Результат</h4>
+      <p id="case-result" aria-live="polite">Утром менеджер может сразу обсудить смету и&nbsp;замер. Площадь, пожелания и&nbsp;время звонка уже собраны в&nbsp;одной заявке.</p>
+      <div class="case-sample">
+        <small>Пример диалога по материалам проекта</small>
+        <div class="case-stages" role="group" aria-label="Что показать">
+          <button type="button" data-stage aria-pressed="true">Диалог</button>
+          <button type="button" data-stage aria-pressed="false">Заявка</button>
+        </div>
+        <div data-panel>
+          <div class="bubbles"><p>Сколько стоит ремонт двушки? 58&nbsp;м², новостройка.</p><p>В квартире уже есть отделка? Подскажите, какие работы включить в&nbsp;смету.</p><p>Стены голые. Нужен ремонт под ключ. Позвоните завтра после десяти, номер оставил в&nbsp;форме.</p></div>
+        </div>
+        <div data-panel hidden>
+          <strong>Запрос на смету</strong><dl><dt>Объект</dt><dd>Двушка, 58&nbsp;м²</dd><dt>Состояние</dt><dd>Без отделки</dd><dt>Работы</dt><dd>Ремонт под ключ</dd><dt>Связь</dt><dd>Телефон из формы</dd></dl><p class="case-task">Перезвонить завтра после 10:00 и&nbsp;договориться о&nbsp;замере.</p>
+        </div>
+      </div>
+    </div>
+  </template>
+  <template id="case-knowledge" data-topic="поиск по внутренним документам компании">
+    <div id="case-story">
+      <h4>Что было</h4>
+      <p>Клиент просит скидку на&nbsp;крупный заказ. Чтобы ответить, новому менеджеру приходится искать правило в&nbsp;инструкциях или ждать ответа коллеги.</p>
+      <h4>Цель</h4>
+      <p>Помочь сотруднику быстро найти правило, сверить ответ с&nbsp;документом и&nbsp;сразу назвать клиенту следующий шаг.</p>
+      <h4>Как устроен поиск</h4>
+      <ol>
+        <li>Для примера взял регламент продаж и&nbsp;разделил правила по&nbsp;размеру скидки. У&nbsp;каждого правила сохранил номер пункта.</li>
+        <li>Связал размер скидки с&nbsp;пунктом регламента. При 8% решение остаётся за&nbsp;менеджером, при 12% нужен руководитель.</li>
+        <li>Добавил проверку для спорных случаев. Выберите 18% и&nbsp;посмотрите, как помощник отвечает, когда в&nbsp;документе нет такого условия.</li>
+      </ol>
+    </div>
+    <div class="case-output">
+      <h4>Результат на примере</h4>
+      <p id="case-result" aria-live="polite">Для скидки 12% требуется согласование руководителя отдела. Менеджер видит основание и&nbsp;знает, какие данные приложить к&nbsp;запросу.</p>
+      <div class="case-sample">
+        <small>Пример на условном регламенте</small>
+        <label for="case-rate">Клиент просит скидку
+          <select id="case-rate"><option value="8">8%</option><option value="12" selected>12%</option><option value="18">18%</option></select>
+        </label>
+        <div class="case-stages" role="group" aria-label="Что показать">
+          <button type="button" data-stage aria-pressed="true">Ответ</button>
+          <button type="button" data-stage aria-pressed="false">Документ</button>
+        </div>
+        <div data-panel>
+          <div class="bubbles"><p id="rate-question"></p><p id="rate-answer"></p></div>
+          <p class="source-row"><svg class="ic" aria-hidden="true"><use href="#quote"/></svg><span id="rule-source"></span></p>
+        </div>
+        <div data-panel hidden>
+          <strong>Регламент продаж</strong>
+          <p data-limit="10">4.1. Скидку до 10% включительно менеджер согласует самостоятельно.</p>
+          <p data-limit="15">4.2. Скидку свыше 10% и до 15% включительно утверждает руководитель отдела продаж. В запросе укажите номер заказа, сумму и&nbsp;причину скидки.</p>
+        </div>
+      </div>
+    </div>
+  </template>
+  <template id="case-crm" data-topic="передачу заявок с сайта и из Telegram в CRM">
+    <div id="case-story">
+      <h4>Что было</h4>
+      <p>На сайте заказали расчёт на&nbsp;20 светильников. Через несколько минут в&nbsp;Telegram попросили добавить ещё пять. Если открыть только заявку с&nbsp;сайта, в&nbsp;счёт попадёт старое количество.</p>
+      <h4>Цель</h4>
+      <p>Связать переписку с&nbsp;нужной сделкой и&nbsp;показать менеджеру, что именно поменялось.</p>
+      <h4>Как работает интеграция</h4>
+      <ol>
+        <li>Собрал пример передачи формы с&nbsp;сайта в&nbsp;CRM. Заявка получает номер и&nbsp;ссылку для продолжения диалога в&nbsp;Telegram.</li>
+        <li>Связал уточнение с&nbsp;исходной заявкой по&nbsp;её номеру. Если номера нет, менеджер проверяет совпадение вручную.</li>
+        <li>Сохранил исходный запрос в&nbsp;истории и&nbsp;показал изменение количества вместе с&nbsp;задачей на&nbsp;пересчёт.</li>
+      </ol>
+    </div>
+    <div class="case-output">
+      <h4>Результат на примере</h4>
+      <p id="case-result" aria-live="polite">В сделке № 184 теперь 25 светильников. Менеджер видит и&nbsp;первоначальный заказ, и&nbsp;уточнение из&nbsp;Telegram.</p>
+      <div class="case-sample">
+        <small>Пример на условной сделке</small>
+        <label class="code-switch"><input type="checkbox" id="case-code" checked> В сообщении есть номер заявки</label>
+        <div class="case-stages" role="group" aria-label="Что показать">
+          <button type="button" data-stage aria-pressed="true">Обращения</button>
+          <button type="button" data-stage aria-pressed="false">Сделка</button>
+        </div>
+        <div data-panel>
+          <div class="case-event"><small>11:20 · Форма на сайте</small><p>Нужен расчёт на&nbsp;20 подвесных светильников для офиса.</p></div><div class="case-event"><small>11:32 · Telegram</small><p id="order-note">К заявке № 184 добавьте ещё 5&nbsp;таких же в&nbsp;переговорную.</p></div>
+        </div>
+        <div data-panel hidden>
+          <strong>Сделка № 184</strong><dl><dt>Позиция</dt><dd>Светильники</dd><dt>С сайта</dt><dd>20 шт.</dd><dt>Из Telegram</dt><dd id="order-change">+5 шт.</dd><dt>В расчёт</dt><dd><mark id="order-total">25 шт.</mark></dd></dl><p class="case-task" id="order-task">Пересчитать предложение и&nbsp;отправить клиенту на&nbsp;проверку.</p>
+        </div>
+      </div>
+    </div>
+  </template>
+  <template id="case-content" data-topic="создание контента для нескольких площадок">
+    <div id="case-story">
+      <h4>Что было</h4>
+      <p>Когда нахожу решение рабочей проблемы, записываю его для себя. Чтобы поделиться им в&nbsp;блоге, приходится заново собирать примеры, писать пост, придумывать первые кадры и&nbsp;готовить обложку.</p>
+      <h4>Цель</h4>
+      <p>Превращать одну проверенную на&nbsp;практике идею в&nbsp;материалы для нескольких площадок, сохраняя мой стиль.</p>
+      <h4>Что я автоматизировал</h4>
+      <ol>
+        <li>Собрал в&nbsp;одной системе темы, исходные заметки и&nbsp;примеры. Для каждого материала сохраняю, откуда взялся совет.</li>
+        <li>Настроил разные форматы. Для Telegram система готовит текст и&nbsp;обложку, для видео предлагает кадры и&nbsp;реплики.</li>
+        <li>Проверяю формулировки и&nbsp;надписи на&nbsp;обложках. Для роликов записываю голос и&nbsp;передаю его в&nbsp;Reelcraft.</li>
+      </ol>
+    </div>
+    <div class="case-output">
+      <h4>Результат</h4>
+      <p id="case-result" aria-live="polite">Из одной заметки о&nbsp;кириллице получились инструкция для Telegram и&nbsp;сценарий с&nbsp;наглядным сравнением двух обложек.</p>
+      <div class="case-sample">
+        <small>Черновики для моего блога</small>
+        <div class="case-stages" role="group" aria-label="Что показать">
+          <button type="button" data-stage aria-pressed="true">Пост</button>
+          <button type="button" data-stage aria-pressed="false">Сценарий</button>
+        </div>
+        <div data-panel>
+          <strong>Как я исправляю текст на&nbsp;ИИ-обложках</strong><p>Заказал обложку со&nbsp;словом «ПАМЯТЬ». Получил «ПАМЯТЬЬ». Теперь прописываю в&nbsp;запросе каждую букву отдельно.</p><p>«В слове шесть букв. П, А, М, Я, Т, Ь. После шестой буквы ничего не&nbsp;добавляй».</p><p>Перед публикацией всё равно проверяю надпись глазами.</p>
+        </div>
+        <div data-panel hidden>
+          <div class="case-event"><small>Первый кадр</small><p>Увеличиваю «ПАМЯТЬЬ» на&nbsp;обложке. «Сколько мягких знаков вы здесь видите?»</p></div><div class="case-event"><small>Запись экрана</small><p>Разбиваю слово в&nbsp;запросе на&nbsp;шесть букв. Отдельно указываю, что мягкий знак один.</p></div><div class="case-event"><small>Финал</small><p>Ставлю обе обложки рядом и&nbsp;выделяю разницу.</p></div>
+        </div>
+      </div>
+    </div>
+  </template>
+  <template id="case-stock" data-topic="прогноз остатков до следующей поставки">
+    <div id="case-story">
+      <h4>Что было</h4>
+      <p>Продавец видит остаток по&nbsp;всей модели. Если закончился востребованный размер, запас других размеров уже не&nbsp;поможет выполнить заказ.</p>
+      <h4>Цель</h4>
+      <p>Заранее рассчитать, сколько футболок каждого размера нужно довезти до&nbsp;следующей поставки.</p>
+      <h4>Что я автоматизировал</h4>
+      <ol>
+        <li>Разделил остатки и&nbsp;средние продажи по&nbsp;размерам. Для прогноза взял срок до&nbsp;следующей поставки в&nbsp;днях.</li>
+        <li>Умножил продажи за&nbsp;день на&nbsp;срок ожидания и&nbsp;вычел запас по&nbsp;каждому размеру. Излишки одного размера не&nbsp;покрывают дефицит другого.</li>
+        <li>Добавил пересчёт при изменении срока. Прогноз предполагает, что спрос останется прежним, без учёта акций и&nbsp;страхового запаса.</li>
+      </ol>
+    </div>
+    <div class="case-output">
+      <h4>Результат на примере</h4>
+      <p id="case-result" aria-live="polite">При поставке через шесть дней нужно довезти пять футболок M и&nbsp;три XL. Размера L хватит. Измените срок и&nbsp;проверьте расчёт.</p>
+      <div class="case-sample">
+        <small>Расчёт на демонстрационных данных</small>
+        <div class="case-stages" role="group" aria-label="Что показать">
+          <button type="button" data-stage aria-pressed="true">Остатки</button>
+          <button type="button" data-stage aria-pressed="false">Пополнение</button>
+        </div>
+        <label for="case-days">Дней до поставки <output id="case-days-value" for="case-days">6</output></label>
+        <input id="case-days" type="range" min="1" max="12" value="6">
+        <div data-panel>
+          <div id="stock-input"></div>
+        </div>
+        <div data-panel hidden>
+          <div id="stock-plan"></div><strong id="stock-total" aria-live="polite"></strong>
+        </div>
+      </div>
+    </div>
+  </template>
+</body>
+</html>
